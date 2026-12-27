@@ -9,6 +9,8 @@ export type LinkItem = {
   badge?: string;
   badgeVariant?: "default" | "accent";
   external?: boolean;
+  /** Adds an App Store button to the card */
+  appStoreHref?: string;
 };
 
 export const socialLinks: LinkItem[] = [
@@ -61,6 +63,17 @@ export const links: LinkItem[] = [
     href: "https://aidesignhq.com",
     category: "project",
     ogImage: "https://aidesignhq.com/og/aidesignhq-og-01-soft-light.png",
+    badge: "Live",
+    badgeVariant: "accent",
+    external: true,
+  },
+  {
+    id: "little-joys",
+    title: "Little Joys",
+    description: "A memory jar app for iPhone.",
+    href: "https://littlejoys.mikeyitua.com",
+    appStoreHref: "https://apps.apple.com/gb/app/little-joys-memory-jar/id6849347864",
+    category: "project",
     badge: "Live",
     badgeVariant: "accent",
     external: true,
