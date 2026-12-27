@@ -136,16 +136,6 @@ export const links: LinkItem[] = [
     external: true,
   },
   {
-    id: "bookmrkr",
-    title: "BookMrkr",
-    description: "Desktop bookmarking app to organize inspiration, links, and assets.",
-    href: "#",
-    category: "tool",
-    ogImage: "/images/bookmrkr.webp",
-    badge: "Soon",
-    badgeVariant: "default",
-  },
-  {
     id: "minikit",
     title: "Minikit",
     description: "Copy-paste component registry for building mini creative tools.",
