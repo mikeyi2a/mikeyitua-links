@@ -1,5 +1,5 @@
 import { type Ref } from "react";
-import { X } from "lucide-react";
+import { ArrowUpRight, X } from "lucide-react";
 import type { LinkItem } from "@/data/links";
 
 const rowClass = "flex items-center justify-between rounded-xl px-4 py-3 text-sm font-medium";
@@ -37,6 +37,7 @@ export function OptionsModal({ link, ref }: { link: LinkItem; ref: Ref<HTMLDialo
               style={{ backgroundColor: "var(--app-surface-bg)" }}
             >
               {option.label}
+              <ArrowUpRight size={16} aria-hidden />
             </a>
           ) : (
             <div
