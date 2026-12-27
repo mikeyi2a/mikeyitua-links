@@ -11,6 +11,8 @@ export type LinkItem = {
   external?: boolean;
   /** Adds an App Store button to the card */
   appStoreHref?: string;
+  /** Clicking the card opens a modal with these. No href means coming soon. */
+  options?: { label: string; href?: string }[];
 };
 
 export const socialLinks: LinkItem[] = [
@@ -61,6 +63,14 @@ export const links: LinkItem[] = [
     description: "A weekly memory jar for iPhone. Open it on 31 December.",
     href: "https://littlejoys.mikeyitua.com",
     appStoreHref: "https://apps.apple.com/gb/app/little-joys-memory-jar/id6849347864",
+    options: [
+      {
+        label: "App Store",
+        href: "https://apps.apple.com/gb/app/little-joys-memory-jar/id6849347864",
+      },
+      { label: "Website", href: "https://littlejoys.mikeyitua.com" },
+      { label: "Android" },
+    ],
     category: "project",
     ogImage: "/images/little-joys.png",
     badge: "Live",
@@ -72,6 +82,7 @@ export const links: LinkItem[] = [
     title: "Playround: Party Games",
     description: "A SwiftUI iOS party game app built for groups.",
     href: "https://apps.apple.com/gb/app/playround-party-games/id6816629655",
+    appStoreHref: "https://apps.apple.com/gb/app/playround-party-games/id6816629655",
     category: "project",
     ogImage: "/images/playround.png",
     badge: "Live",
