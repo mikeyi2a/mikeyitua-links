@@ -56,37 +56,12 @@ export const links: LinkItem[] = [
     external: true,
   },
   {
-    id: "aidesignhq",
-    title: "AI Design HQ",
-    description:
-      "A curated resource library for designers making the shift to AI-native.",
-    href: "https://aidesignhq.com",
-    category: "project",
-    ogImage: "https://aidesignhq.com/og/aidesignhq-og-01-soft-light.png",
-    badge: "Live",
-    badgeVariant: "accent",
-    external: true,
-  },
-  {
     id: "little-joys",
     title: "Little Joys",
     description: "A memory jar app for iPhone.",
     href: "https://littlejoys.mikeyitua.com",
     appStoreHref: "https://apps.apple.com/gb/app/little-joys-memory-jar/id6849347864",
     category: "project",
-    badge: "Live",
-    badgeVariant: "accent",
-    external: true,
-  },
-  {
-    id: "typiva",
-    title: "Typiva",
-    description:
-      "AI font discovery tool — pairings, alternatives, and brand kits from a single prompt.",
-    href: "https://typiva.com",
-    category: "project",
-    ogImage:
-      "https://storage.googleapis.com/gpt-engineer-file-uploads/NAW7im3NcyTPDeK4YupmYInkfBX2/social-images/social-1760314657413-typiva OG image.png",
     badge: "Live",
     badgeVariant: "accent",
     external: true,
